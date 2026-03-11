@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>كرسي السجود - راحة تامة أثناء الصلاة</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configuration des couleurs personnalisées Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2ab1a4', // Turquoise demandé
+                        primaryDark: '#23958a',
+                        light: '#f8fafc',
+                    },
+                    fontFamily: {
+                        arabic: ['"Tajawal"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome pour les icônes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { font-family: 'Tajawal', sans-serif; }
+        
+        /* Options de style pour le scroll smooth */
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="bg-light text-gray-800 antialiased">
+
+    <!-- En-tête (Hero Section) -->
+    <header class="bg-white shadow-sm">
+        <div class="max-w-4xl mx-auto px-4 py-8 md:py-16 text-center">
+            <h1 class="text-3xl md:text-5xl font-extrabold text-gray-900 leading-tight mb-4">
+                تخلص من آلام المفاصل والركبة عند <span class="text-primary">الصلاة</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
+                تصميم طبي مريح يوفر لك الدعم المثالي لأداء فريضتك بخشوع وبدون ألم.
+            </p>
+            <!-- Remplacez le lien src de l'image par le lien de votre vraie image -->
+            <img src="https://via.placeholder.com/600x400/2ab1a4/FFFFFF?text=صورة+كرسي+السجود+هنا" alt="كرسي السجود الطبي" class="mx-auto rounded-xl shadow-lg border border-gray-100 mb-8 w-full max-w-2xl object-cover">
+            
+            <a href="#order-section" class="inline-block bg-primary hover:bg-primaryDark text-white text-xl font-bold py-4 px-10 rounded-full shadow-lg transform transition hover:scale-105">
+                اطلب الآن - الدفع عند الاستلام
+            </a>
+        </div>
+    </header>
+
+    <!-- Section Avantages -->
+    <section class="py-12 bg-gray-50">
+        <div class="max-w-4xl mx-auto px-4">
+            <h2 class="text-2xl md:text-3xl font-bold text-center mb-10 text-gray-800">لماذا تختار كرسي السجود الخاص بنا؟</h2>
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Avantage 1 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm text-center border border-gray-100 transform transition hover:-translate-y-1 hover:shadow-md cursor-default">
+                    <div class="w-16 h-16 bg-teal-50 rounded-full flex items-center justify-center mx-auto mb-4 text-primary text-2xl">
+                        <i class="fa-solid fa-couch"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2">راحة قصوى</h3>
+                    <p class="text-gray-600">طبقات من الإسفنج الطبي عالي الكثافة لراحة المفاصل.</p>
+                </div>
+                <!-- Avantage 2 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm text-center border border-gray-100 transform transition hover:-translate-y-1 hover:shadow-md cursor-default">
+                    <div class="w-16 h-16 bg-teal-50 rounded-full flex items-center justify-center mx-auto mb-4 text-primary text-2xl">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2">متانة وجودة</h3>
+                    <p class="text-gray-600">هيكل قوي يدوم لسنوات طويلة ويتحمل الأوزان.</p>
+                </div>
+                <!-- Avantage 3 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm text-center border border-gray-100 transform transition hover:-translate-y-1 hover:shadow-md cursor-default">
+                    <div class="w-16 h-16 bg-teal-50 rounded-full flex items-center justify-center mx-auto mb-4 text-primary text-2xl">
+                        <i class="fa-solid fa-person-praying"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2">دعم مريح</h3>
+                    <p class="text-gray-600">مصمم هندسياً ليناسب وضعية السجود ويخفف الضغط.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Formulaire & Offres -->
+    <section id="order-section" class="py-16 bg-white">
+        <div class="max-w-3xl mx-auto px-4">
+            <div class="bg-gray-50 rounded-2xl p-6 md:p-10 shadow-md border border-gray-200">
+                <h2 class="text-2xl font-bold text-center mb-8">اختر العرض المناسب واملأ الاستمارة</h2>
+                
+                <form id="orderForm" class="space-y-6">
+                    
+                    <!-- Sélection de l'offre -->
+                    <div class="space-y-3 relative z-0">
+                        <label class="block font-bold text-gray-700">الكمية المطلوبة:</label>
+                        
+                        <label class="flex items-center justify-between p-4 border-2 border-transparent bg-white rounded-lg shadow-sm cursor-pointer hover:border-primary transition [&:has(input:checked)]:border-primary [&:has(input:checked)]:bg-teal-50 relative">
+                            <div class="flex items-center">
+                                <input type="radio" name="offer" value="1 قطعة - 1600 دج" class="w-5 h-5 text-primary" required checked>
+                                <span class="mr-3 font-semibold">1 قطعة</span>
+                            </div>
+                            <span class="font-bold text-primary">1600 دج</span>
+                        </label>
+
+                        <label class="flex items-center justify-between p-4 border-2 border-transparent bg-white rounded-lg shadow-sm cursor-pointer hover:border-primary transition [&:has(input:checked)]:border-primary [&:has(input:checked)]:bg-teal-50 relative">
+                            <div class="flex items-center">
+                                <input type="radio" name="offer" value="قطعتين - 2900 دج" class="w-5 h-5 text-primary">
+                                <span class="mr-3 font-semibold">قطعتين <span class="text-sm font-normal text-green-600 bg-green-100 px-2 py-1 rounded-full mr-2">توفير 300 دج</span></span>
+                            </div>
+                            <span class="font-bold text-primary">2900 دج</span>
+                        </label>
+
+                        <label class="flex items-center justify-between p-4 border-2 border-transparent bg-white rounded-lg shadow-sm cursor-pointer hover:border-primary transition [&:has(input:checked)]:border-primary [&:has(input:checked)]:bg-teal-50 relative">
+                            <!-- Badge Populaire -->
+                            <div class="absolute -top-3 -right-3">
+                                <span class="bg-red-500 text-white text-xs font-bold px-3 py-1 rounded-full shadow-sm animate-pulse">الأكثر طلباً 🔥</span>
+                            </div>
+                            <div class="flex items-center">
+                                <input type="radio" name="offer" value="3 قطع - 4100 دج" class="w-5 h-5 text-primary">
+                                <span class="mr-3 font-semibold">3 قطع <span class="text-sm font-normal text-green-600 bg-green-100 px-2 py-1 rounded-full mr-2">أفضل عرض</span></span>
+                            </div>
+                            <span class="font-bold text-primary">4100 دج</span>
+                        </label>
+                    </div>
+
+                    <!-- Informations Client -->
+                    <div class="mt-8 pt-6 border-t border-gray-200">
+                        <div class="mb-4">
+                            <label class="block text-gray-700 font-bold mb-2">الاسم الكامل:</label>
+                            <input type="text" name="nom" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition" placeholder="أدخل اسمك الكامل">
+                        </div>
+
+                        <div class="mb-4">
+                            <label class="block text-gray-700 font-bold mb-2">رقم الهاتف:</label>
+                            <input type="tel" name="telephone" required dir="ltr" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent text-right transition" placeholder="05XX XX XX XX">
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                            <div>
+                                <label class="block text-gray-700 font-bold mb-2">الولاية:</label>
+                                <select name="wilaya" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary bg-white transition cursor-pointer">
+                                    <option value="">اختر الولاية...</option>
+                                    <option value="01">01 - أدرار</option>
+                                    <option value="02">02 - الشلف</option>
+                                    <option value="03">03 - الأغواط</option>
+                                    <option value="04">04 - أم البواقي</option>
+                                    <option value="05">05 - باتنة</option>
+                                    <option value="06">06 - بجاية</option>
+                                    <option value="07">07 - بسكرة</option>
+                                    <option value="08">08 - بشار</option>
+                                    <option value="09">09 - البليدة</option>
+                                    <option value="10">10 - البويرة</option>
+                                    <option value="11">11 - تمنراست</option>
+                                    <option value="12">12 - تبسة</option>
+                                    <option value="13">13 - تلمسان</option>
+                                    <option value="14">14 - تيارت</option>
+                                    <option value="15">15 - تيزي وزو</option>
+                                    <option value="16">16 - الجزائر</option>
+                                    <option value="17">17 - الجلفة</option>
+                                    <option value="18">18 - جيجل</option>
+                                    <option value="19">19 - سطيف</option>
+                                    <option value="20">20 - سعيدة</option>
+                                    <option value="21">21 - سكيكدة</option>
+                                    <option value="22">22 - سيدي بلعباس</option>
+                                    <option value="23">23 - عنابة</option>
+                                    <option value="24">24 - قالمة</option>
+                                    <option value="25">25 - قسنطينة</option>
+                                    <option value="26">26 - المدية</option>
+                                    <option value="27">27 - مستغانم</option>
+                                    <option value="28">28 - المسيلة</option>
+                                    <option value="29">29 - معسكر</option>
+                                    <option value="30">30 - ورقلة</option>
+                                    <option value="31">31 - وهران</option>
+                                    <option value="32">32 - البيض</option>
+                                    <option value="33">33 - إليزي</option>
+                                    <option value="34">34 - برج بوعريريج</option>
+                                    <option value="35">35 - بومرداس</option>
+                                    <option value="36">36 - الطارف</option>
+                                    <option value="37">37 - تندوف</option>
+                                    <option value="38">38 - تيسمسيلت</option>
+                                    <option value="39">39 - الوادي</option>
+                                    <option value="40">40 - خنشلة</option>
+                                    <option value="41">41 - سوق أهراس</option>
+                                    <option value="42">42 - تيبازة</option>
+                                    <option value="43">43 - ميلة</option>
+                                    <option value="44">44 - عين الدفلى</option>
+                                    <option value="45">45 - النعامة</option>
+                                    <option value="46">46 - عين تموشنت</option>
+                                    <option value="47">47 - غرداية</option>
+                                    <option value="48">48 - غليزان</option>
+                                    <option value="49">49 - تيميمون</option>
+                                    <option value="50">50 - برج باجي مختار</option>
+                                    <option value="51">51 - أولاد جلال</option>
+                                    <option value="52">52 - بني عباس</option>
+                                    <option value="53">53 - إن صالح</option>
+                                    <option value="54">54 - إن قزام</option>
+                                    <option value="55">55 - تقرت</option>
+                                    <option value="56">56 - جانت</option>
+                                    <option value="57">57 - المغير</option>
+                                    <option value="58">58 - المنيعة</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-gray-700 font-bold mb-2">البلدية:</label>
+                                <input type="text" name="commune" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition" placeholder="أدخل اسم البلدية">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Message d'alerte -->
+                    <div id="statusMessage" class="hidden text-center font-bold p-3 rounded-lg" role="alert"></div>
+
+                    <!-- Bouton Submit -->
+                    <button type="submit" id="submitBtn" class="w-full bg-primary hover:bg-primaryDark text-white text-xl font-bold py-4 px-6 rounded-xl shadow-lg transform transition hover:scale-105 active:scale-95 flex justify-center items-center">
+                        <span id="btnText">اشتري الآن - الدفع عند الاستلام</span>
+                        <i id="loadingIcon" class="fa-solid fa-spinner fa-spin hidden mr-2"></i>
+                    </button>
+                    
+                    <div class="flex items-center justify-center gap-4 text-sm text-gray-500 font-medium">
+                        <span class="flex items-center gap-1"><i class="fa-solid fa-truck text-primary"></i> توصيل سريع</span>
+                        <span class="flex items-center gap-1"><i class="fa-solid fa-money-bill-wave text-primary"></i> دفع عند الاستلام</span>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-gray-400 text-center py-8">
+        <p class="mb-2">© 2026 جميع الحقوق محفوظة.</p>
+        <p class="text-sm">مصمم خصيصاً لراحتك أثناء الصلاة</p>
+    </footer>
+
+    <!-- Logic JavaScript -->
+    <script>
+        // REMPLACEZ CETTE URL PAR L'URL DONNÉE PAR GOOGLE APPS SCRIPT
+        // Exemple : 'https://script.google.com/macros/s/AKfycb.../exec'
+        const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxOEPMBmXK6yiFOqbLsD3Dh-__ztKIbSn5n24Hb3_Xgdbipy3WJa3h5sGPY3QJNQnd5/exec';
+
+        const form = document.getElementById('orderForm');
+        const submitBtn = document.getElementById('submitBtn');
+        const btnText = document.getElementById('btnText');
+        const loadingIcon = document.getElementById('loadingIcon');
+        const statusMessage = document.getElementById('statusMessage');
+
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            // État de chargement
+            btnText.textContent = 'جاري الإرسال...';
+            loadingIcon.classList.remove('hidden');
+            submitBtn.disabled = true;
+            submitBtn.classList.add('opacity-75', 'cursor-not-allowed');
+            statusMessage.classList.add('hidden');
+
+            const formData = new FormData(form);
+
+            // Vérification si le lien Google Script est défini (pour éviter les erreurs silencieuses)
+            if (GOOGLE_SCRIPT_URL === 'VOTRE_URL_GOOGLE_APPS_SCRIPT_ICI') {
+                statusMessage.textContent = 'تنبيه: الرجاء ربط سكربت Google (تحديث الرابط في الكود) لكي يعمل الإرسال.';
+                statusMessage.className = 'text-center font-bold p-3 rounded-lg bg-yellow-100 text-yellow-800 mb-4 block';
+                
+                // Rétablir le bouton
+                resetButton();
+                return;
+            }
+
+            try {
+                // Utilisation de fetch avec method POST standard
+                const response = await fetch(GOOGLE_SCRIPT_URL, {
+                    method: 'POST',
+                    body: formData
+                    // Note: 'no-cors' est parfois nécessaire avec Google Apps Script depuis frontend pur,
+                    // mais cela empêche de lire la réponse (response.ok est false par défaut avec no-cors).
+                    // Généralement, Google Script en mode Web App accepte form-data directement.
+                });
+
+                // Dans le cas de Google Apps Script, on considère réussi si pas d'exception réseau
+                statusMessage.textContent = 'تم تسجيل طلبك بنجاح! سنتصل بك قريباً.';
+                statusMessage.className = 'text-center font-bold p-3 rounded-lg bg-green-100 text-green-700 mb-4 block';
+                form.reset();
+                
+            } catch (error) {
+                console.error("Erreur Fetch:", error);
+                statusMessage.textContent = 'عذراً، حدث خطأ أثناء إرسال الطلب. يرجى المحاولة مرة أخرى أو الاتصال بنا مباشرة.';
+                statusMessage.className = 'text-center font-bold p-3 rounded-lg bg-red-100 text-red-700 mb-4 block';
+            } finally {
+                resetButton();
+            }
+        });
+
+        function resetButton() {
+            btnText.textContent = 'اشتري الآن - الدفع عند الاستلام';
+            loadingIcon.classList.add('hidden');
+            submitBtn.disabled = false;
+            submitBtn.classList.remove('opacity-75', 'cursor-not-allowed');
+        }
+    </script>
+</body>
+</html>
